@@ -99,7 +99,7 @@ _Run 2026-11-18 with `python3 tools/audit_repo.py --markdown` (re-run any time; 
 
 ## Known gaps — need the author (details in the chat report)
 1. **Sanity write access** (Studio URL + a signed-in browser session, or an Editor API token). Nothing in this repo can create the draft until this exists.
-2. **Postcards** are photo composites of real photos of Danny & Daniel — no source photos/process in the repo.
+2. **Postcards** — process now documented (`docs/postcard-pipeline.md`) and step 4 automated (`tools/compose_postcard.py`); visual QA of selfie alignment still needed on first run; `rembg` must be installed for background removal.
 3. **Approved references** for Jen, Grandpa, Old-Timer are *candidates* (pending approval); Teddy Roosevelt's Replicate model name is unrecorded.
 4. **Story 1 cover prompt** was never recorded; the cover template is reverse-engineered from Story 2.
 5. **Cover typography** (font/size/placement) is approximated in `tools/cover_style.json`.

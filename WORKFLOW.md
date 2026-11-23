@@ -40,7 +40,7 @@ Run the checklist in `canon/project-instructions.md` ("Quality Self-Assessment")
 
 ### 6 · Covers & postcard
 - `coverImage` 1:1 (1024) and `coverImagePortrait` 9:16 (1152×2048): generated with the cover template (`prompts/…`, `docs/history/prompts-cover.md`, `tools/cover_style.json`); title text overlaid by `tools/generate_story_images.py --title-mode overlay`.
-- `postcard`: photo composite (real photos of Danny & Daniel over comic art) — **currently author-supplied** (see AUDIT.md "Missing").
+- `postcard`: selfie composite — FLUX Pro scene + Daniel LoRA selfie + Danny LoRA selfie, layered by `tools/compose_postcard.py`. Full process: `docs/postcard-pipeline.md`.
 
 ### 7 · Inline panels
 `python3 tools/generate_story_images.py stories/storyNNN/storyNNN-panels.json --out stories/storyNNN/images` (dry-run first with `--dry-run`). Routes: Danny/Daniel/Hater/Prosecutor LoRAs; Jenni/Jen/Grandpa/Old-Timer via flux-2-max/pro with references from `references/approved/`; Johnny Cash via gpt-image-2. Pinned versions in `tools/replicate_versions.json`. Never set `disable_safety_checker`. Retries/429 handled by the runner.
