@@ -46,6 +46,10 @@ CHARACTERS: dict[str, tuple[list[str], str]] = {
         "tired eyes that miss nothing, practical stylish clothing"),
     "grandpa": (["S1-p15"],
         "the same man as the reference, seventies, lean and quiet, flannel shirt, reading glasses pushed up on his forehead, unbothered expression"),
+    "teddy_roosevelt": ([],
+        "an accurate likeness of the real Theodore Roosevelt as Colonel of the Rough Riders in 1898: his actual face with the broad square jaw, "
+        "thick bristling walrus mustache, round wire-rimmed pince-nez spectacles, squinting intense eyes and toothy confident grin, "
+        "wide-brimmed campaign hat with the brim pinned up, blue neckerchief with polka dots, khaki Rough Rider uniform, barrel chest"),
     "jenni": ([],
         "a beautiful woman in her late forties with understated natural beauty, no makeup, long natural wavy surfer blonde hair the color of dry hay "
         "worn loose and a little wild, fine-line botanical tattoos up one forearm, silver rings on most fingers, thrifted men's chambray shirt with rolled sleeves, "
@@ -56,6 +60,7 @@ CHARACTERS: dict[str, tuple[list[str], str]] = {
 # Per-character render attempts, tried in order until one succeeds.  Only documented, per-request
 # knobs are used (flux-2-pro ``safety_tolerance``); the LoRA routes never relax any filter.
 ATTEMPTS: dict[str, list[dict]] = {
+    "teddy_roosevelt": [{"route": "flux2pro", "no_refs": True}, {"route": "gptimage2", "no_refs": True}],  # real-likeness prompt, no comic refs; gpt-image-2 flagged E005 on first try
     "johnny_cash": [{"route": "gptimage2"}],  # flux-2-pro safety-flags this likeness
 }
 

@@ -167,5 +167,41 @@
    "https://cdn.sanity.io/images/d205mlci/production/e62b69643fad6f2ca1a748237850e7499c04ebe9-1024x1024.webp",
    "https://cdn.sanity.io/images/d205mlci/production/b49ad67d9188062b73c2638a23f30251402df9a2-1024x1024.webp"
   ]
+ },
+ {
+  "character": "teddy_roosevelt",
+  "attempt": {
+   "route": "gptimage2",
+   "no_refs": true
+  },
+  "error": "prediction wb65mbwyghrmw0d25tavcc08pc failed: Prediction failed: Async prediction failed: ModelError: The input or output was flagged as sensitive. Please try again with different inputs. (E005) (uIJ6l3ruRD)"
+ },
+ {
+  "character": "teddy_roosevelt",
+  "file": "references/generated-refs/teddy_roosevelt/teddy_roosevelt-cand1.webp",
+  "prediction": "https://replicate.com/p/b15awkedy1rmy0d25tatgc8n54",
+  "version": "hidden",
+  "seed": 1000,
+  "model": "black-forest-labs/flux-2-pro",
+  "attempt": {
+   "route": "flux2pro",
+   "no_refs": true
+  },
+  "prompt": "2D graphic novel illustration in the style of a Mike Mignola inked comic panel, bold heavy black ink linework, dramatic chiaroscuro, deep blacks with muted earth tones, desaturated ochres and burnt reds, warm amber accents, rough crosshatching and halftone grain, woodcut-like rendering, strong geometric shadow shapes, flat cel shading, colored ink on paper, an accurate likeness of the real Theodore Roosevelt as Colonel of the Rough Riders in 1898: his actual face with the broad square jaw, thick bristling walrus mustache, round wire-rimmed pince-nez spectacles, squinting intense eyes and toothy confident grin, wide-brimmed campaign hat with the brim pinned up, blue neckerchief with polka dots, khaki Rough Rider uniform, barrel chest, head and upper body portrait facing slightly three-quarter, plain solid white background, clean uncluttered composition, plain panel with no lettering or signatures",
+  "reference_images": []
+ },
+ {
+  "character": "teddy_roosevelt",
+  "file": "references/generated-refs/teddy_roosevelt/teddy_roosevelt-cand2.webp",
+  "prediction": "https://replicate.com/p/3rc8f4g04srmt0d25tba8pwecm",
+  "version": "hidden",
+  "seed": 1001,
+  "model": "black-forest-labs/flux-2-pro",
+  "attempt": {
+   "route": "flux2pro",
+   "no_refs": true
+  },
+  "prompt": "2D graphic novel illustration in the style of a Mike Mignola inked comic panel, bold heavy black ink linework, dramatic chiaroscuro, deep blacks with muted earth tones, desaturated ochres and burnt reds, warm amber accents, rough crosshatching and halftone grain, woodcut-like rendering, strong geometric shadow shapes, flat cel shading, colored ink on paper, an accurate likeness of the real Theodore Roosevelt as Colonel of the Rough Riders in 1898: his actual face with the broad square jaw, thick bristling walrus mustache, round wire-rimmed pince-nez spectacles, squinting intense eyes and toothy confident grin, wide-brimmed campaign hat with the brim pinned up, blue neckerchief with polka dots, khaki Rough Rider uniform, barrel chest, head and upper body portrait facing slightly three-quarter, plain solid white background, clean uncluttered composition, plain panel with no lettering or signatures",
+  "reference_images": []
  }
 ]

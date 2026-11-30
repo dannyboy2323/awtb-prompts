@@ -1232,7 +1232,7 @@ _None yet — fill in as stories are completed and payoffs delivered._
 | Danny's father's name and history; siblings                                  | Decision pending                          |
 | Danny's mother's name and present-day role ("Grandma")                       | Decision pending — do not invent          |
 | Whether Jenni ever travels through time                                      | Author decision — HELD (she knows; she does not go) |
-| Whether Danny has children other than Daniel in the series                   | **Author to confirm** (the Nov 3 ruling said "closer to his kids"; only Daniel is established) |
+| Danny's older children | **Locked Nov 30 2026:** Nolan (male, 19) and Jordie (female, 16), by a different mother, **Joanne**. Reconcile with "Jen was his one real relationship" (author to confirm wording) and with where they live / how often Danny sees them — NOT yet established | Author to confirm |
 | Where Jenni's apartment is                                                   | **Decided (Nov 18):** Northern Virginia just outside D.C., ~20 min from Daniel; town unnamed |
 | The full story of Danny's crime                                              | Stories 50–200                            |
 | Cash's one direct statement to Danny and Daniel                              | ~Story 50                                 |
