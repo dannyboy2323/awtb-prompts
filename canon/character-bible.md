@@ -895,6 +895,20 @@ The one thing that needs to be said. Never more. He is the master of the necessa
 
 ---
 
+### OBSERVED IN STORIES 1–2 (logged from the manuscripts — these win over any earlier summary)
+
+**How he arrives.** Story 1: "He didn't walk up. He resolved, the way a reflection resolves on water when the wind dies" — hanging a few inches above the grass without troubling it, giving off a faint light the Cuban sun should have erased, **translucent at the edges (the hillside shows through his shoulders)**, "a man who had been sent to us, and only us." Story 2: standing in the shade of a stoop awning, in black, ninety degrees, unbothered; brick shows through his shoulders; a crowd moves through the space near him and no head turns ("a cool spot in the heat"). Danny's conclusion: "He is shown to us. Only us."
+
+**Dress and face.** Black, "not a uniform. Just black, the way someone wears a color when they have decided it is the only correct choice." "The face of a man who had seen things, processed them, and emerged as something harder and warmer at the same time."
+
+**Lines logged.**
+- S1: *"Cuba. 1898. You're about to be in the middle of the Battle of San Juan Hill."* / *"The man on the horse up there is Theodore Roosevelt. There's a sniper in the trees to the northeast. He's going to take a shot at the Colonel twice. The boy needs to stop the second one."* / *"There are donuts in the boy's backpack. Four of them. Don't eat them. They're how you get home."* / to Danny: *"I'll be around."* Daniel: "Was that Johnny Cash?" Danny: "I think so." Daniel: "Cool."
+- S2: *"Brooklyn. 1992. You hear that big man over there?"* / *"Right now he's got two roads in front of him, and he's standing on both. One of them ends in about five years. The other one never ends at all."* / *"You're not here to save his life. You're here so the boy can be the boy. That'll do it."* / *"The donuts are in the bag. Don't eat 'em early."* Daniel: "Are you going to explain who you are this time?" Cash: *"No."* (a half-smile "that on a less serious man would have become a smile").
+
+**Pattern to keep:** (1) names the year and place; (2) names the one historical person and what matters about them; (3) tells Daniel his role in one line; (4) the donut rule; (5) one parting line to Danny or a refusal of the question; (6) gone. Always addresses Daniel directly, always looks at Daniel first. He tells the truth about stakes ("the boy needs to stop the second one") and withholds the "why." Daniel's reaction: unbothered ("Cool." / "Okay."); each story Daniel saves a question for him.
+
+**Visual canon.** Obvious hologram, matching Story 1: full-length figure, slightly translucent, a thin glowing cyan-white contour around the silhouette (S1-p37, S1-p38), long black coat/black shirt/black trousers, dark swept-back hair with a forelock, deeply lined face, calm level stare. The Story 2 panels drifted (S2-p32 a halo and a sign; S2-p34 a solid close-up in a doorway); **S1-p37 and S1-p38 are the look to match**, S2-p34 is the best face reference. Approved refs: `references/approved/johnny_cash-03` (S1-p37), `-04` (S2-p34 face), `-05` (S1-p38), plus `-01`/`-02` (gpt-image-2). Route: gpt-image-2 only (flux-2-pro safety-flags the likeness); never bypass the filter.
+
 ### BEHAVIORAL RULES FOR WRITERS
 
 1. Cash says exactly what needs to be said and nothing more. This is the primary rule.
