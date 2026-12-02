@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 CANON = ["series-bible", "character-bible", "world-guide", "style-voice-guide", "timeline-continuity-bible",
-         "theme-symbol-guide", "project-instructions"]
+         "theme-symbol-guide", "project-instructions", "old-timer-bible"]
 ASSETS = ["adventures.md", "intros.yaml", "phrases.yaml", "prison_sayings.yaml", "story_lessons.yaml", "dad-jokes.yaml"]
 DOCS = ["docs/image-generation-pipeline.md", "docs/image-prompt-library.md", "docs/visual-bible.md",
         "docs/pipeline-corrections.md", "WORKFLOW.md", "README.md"]

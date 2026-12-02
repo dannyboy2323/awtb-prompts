@@ -19,7 +19,7 @@ mirror disagree, **this repo wins**.
 | `prompts/registry.json` | Machine-readable registry of every logged run; `status`: logged → proven / rejected |
 | `WORKFLOW.md` | **Start here for generating a story** — concept → outline → manuscript → panels → Sanity draft → publish |
 | `AUDIT.md` | Coverage audit (automated) + known gaps |
-| `canon/` | series-bible, character-bible, world-guide, style-voice-guide, timeline-continuity-bible, theme-symbol-guide, project-instructions |
+| `canon/` | series-bible, character-bible, world-guide, style-voice-guide, timeline-continuity-bible, theme-symbol-guide, project-instructions, **old-timer-bible** |
 | `assets/` | adventures, intros, phrases, prison sayings, story lessons, dad jokes (each used once per story) |
 | `characters/<name>/` | per-character `bible.md`, `image-guide.md`, `reference-sheet.jpg` (Jenni's v2.0 bible is hand-written: `characters/jenni/bible.md`) |
 | `references/characters, places-objects, covers, postcards, style` | Reference sheets built from published Stories 1–2 |

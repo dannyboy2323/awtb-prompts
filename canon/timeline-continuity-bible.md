@@ -673,7 +673,7 @@ Danny's Reaction: [Brief note]
 **Story 1 — Battle of San Juan Hill, Cuba 1898:**
 Setting: Cuban hillside, mid-battle
 Period appearance: An old Cuban farmer watching the battle from a tree line, completely unbothered
-What He Said: _(confirm from `story001-manuscript.md` and log here)_
+What He Said: _"Time moves in one direction only if you're standing still. On a hill like this, it moves in six at once."_ / to Daniel: _"Your father was always going to make it back, the sacred flame needs him close to its protector. We all do."_ (Logged from the manuscript Nov 2026. See `old-timer-bible.md` §5.)
 Fragment: First introduction — establishes his presence, gives nothing away yet
 Daniel's Reaction: Notices him immediately. Says nothing.
 Danny's Reaction: Doesn't notice him until Daniel mentions it afterward.
