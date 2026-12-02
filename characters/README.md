@@ -9,7 +9,7 @@ One folder per recurring character: `bible.md` (canon dossier), `image-guide.md`
 | [Jen Boice (Mom)](./jen/image-guide.md) | flux-2-pro / flux-2-max with reference images (no LoRA) | — | 3 | No approved render set yet — candidates only (pending author approval). |
 | [Jenni (Jennifer Lewis, Danny's girlfriend)](./jenni/image-guide.md) | flux-2-max with approved reference images (no LoRA) | — | 8 | APPROVED reference set (8 images) supplied by the author 2026-11-19. |
 | [Johnny Cash (the Hologram Guide)](./johnny-cash/image-guide.md) | gpt-image-2 (flux-2-pro safety-flags the likeness) | — | 3 | APPROVED hologram renders (glowing cyan contour) — the Story 1–2 look. |
-| [The Old-Timer](./old-timer/image-guide.md) | flux-2-pro with reference images (or LoRA to be trained) | — | 3 | Candidates only (pending approval). |
+| [The Old-Timer](./old-timer/image-guide.md) | flux-2-pro with reference images (or LoRA to be trained) | — | 4 | Approved from the published panels (S2-p43 face, S1-p64 costume/beard, S2-p42 scene). Face drifted between the three renders; the locked features in old-timer-bible.md section 9 resolve it. |
 | [Grandpa (Danny's father)](./grandpa/image-guide.md) | flux-2-pro with reference images | — | 3 | One published panel (S1-p15) + candidates (pending approval). |
 | [The Prosecutor (Fun Police)](./prosecutor/image-guide.md) | LoRA (flux-dev) | `CHARACTERPROSECUTOR` | 3 | Trained; trigger confirmed (no hash). |
 | [The Hater (Fun Police)](./hater/image-guide.md) | LoRA (flux-dev) | `CHARACTERHATER` | 2 | Trained; needs the mandatory anti-Hellboy block. |

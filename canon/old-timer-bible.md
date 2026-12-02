@@ -37,6 +37,16 @@ Three things were scattered or missing:
 9. **The answer to the homework is always partial.** Digging yields a satisfying piece, never the whole.
 10. **The reader is never ahead of the leads by more than one clue**, and never behind by more than two.
 
+### 3a. His craft signature (observed in Stories 1 and 2)
+
+- **Entrance:** no preamble, mid-conversation, "as if the conversation had been running the whole time and we had simply stepped back into range of it" (S2). In S1 he walks alongside them; in S2 they pass his table.
+- **Posture toward Daniel:** the look of "someone you have been waiting a very long time to see" (S1); glad to see him (S2). Danny's note: "He was happy to see you."
+- **The line is delivered sideways**, while doing something else (watching the hill; slapping down a domino). The second line goes to Daniel.
+- **Exit:** gone "the way a word is present and then said" (S1); at the table "three players, arguing about whose turn it was" (S2). Never a dramatic vanish.
+- **After:** Daniel files it away ("I don't know. But he knew something." / "He knew us."). Danny writes "I'll be working on what it means for a while."
+- **Skill without sight:** walks a battlefield without a misstep; wins at dominoes without looking at the board.
+- **Dress:** wears the period costume "the way the very old wear any costume, as something that had happened to him." S1 Rough Rider; S2 church shirt and a short-brim hat. (The earlier timeline note calling the S1 version an "old Cuban farmer" was wrong and is corrected.)
+
 ## 4. THE GROUND TRUTH (author-only; the answer every clue points to)
 
 *Proposed from existing canon (Fire = collective joy; time as a field; entanglement; landings are chosen). **[AUTHOR DECISION]** to approve or change.*
@@ -59,7 +69,7 @@ Format: **Story → clue (what he says) → what it adds → Daniel's homework h
 
 | # | Status | Setting | The clue | Adds | Homework hook (Daniel digs in real time) | Pays into |
 |---|---|---|---|---|---|---|
-| 1 | **Logged** | San Juan Hill 1898 (old Cuban-looking man in Rough Rider dress) | "Time moves in one direction only if you're standing still. On a hill like this, it moves in six at once." / "Your father was always going to make it back, the sacred flame needs him close to its protector. We all do." | Time is not one direction; the "sacred flame" and its "protector" are named; Danny is part of the circuit | *None assigned (S1 predates the homework loop).* Retro hook: Daniel looks up "six directions of time." | Layers 1, 5 |
+| 1 | **Logged** | San Juan Hill 1898 (an old man in Rough Rider dress, worn "as something that had happened to him") | "Time moves in one direction only if you're standing still. On a hill like this, it moves in six at once." / "Your father was always going to make it back, the sacred flame needs him close to its protector. We all do." | Time is not one direction; the "sacred flame" and its "protector" are named; Danny is part of the circuit | *None assigned (S1 predates the homework loop).* Retro hook: Daniel looks up "six directions of time." | Layers 1, 5. *Note "We all do": the "we" implies others who need Daniel's circuit (Cash, the Fire, the Old-Timer's own kind). Pay it off, don't ignore it.* |
 | 2 | **Logged** | Bed-Stuy 1992 (domino table) | "That boy of yours says things before they're true. Been doing it his whole life. Gonna do it again before the sun's all the way down." / "Go on and be loud, now." | Daniel is prophecy-adjacent; his words land before events | Daniel starts keeping a list of "things I said that came true" (the notebook) | Layer 5; the "audience/variable" thread |
 | 3 | **Logged (outline)** | Ettrick Forest 1297 (seannachie whittling an oak bull) | "Takes a long time to make one of these right. Longer than it takes to make a man. But you only ever carve it once." / to Danny: "You've been here before. Not you. The shape of you." / "Go on. Your bull's waiting." | The past repeats in *shape*; a line carries through people; one life, carved once | Daniel + Jenni chase the Turnbull line: the 1315 Philiphaugh charter, Helen Trumbull's old photos; "what does 'shape of you' mean?" (Jenni's new-age reading offered as a question) | Layers 1, 3; Turnbull thread |
 | 4 | Planned | Sorbonne 1910 | "Everyone who ever stepped in front of something was standing in the same spot." | Landings = places someone *stepped* | Daniel lists every landing so far and what each person stepped in front of; finds the pattern | Layer 3 |
@@ -114,7 +124,17 @@ Log every appearance in `timeline-continuity-bible.md` (Old-Timer Appearance Log
 
 ## 9. VISUAL CANON (for images)
 
-Ancient, deeply weathered face; long white beard; **both eyes milk-white and clouded**; slight knowing, amused smile; period-appropriate dress; always the same face across eras. Approved reference candidates: `references/approved/` (old_timer). Use `flux-2-pro` with the approved refs; the standard Mignola style block on every prompt; never share a panel with the Fun Police.
+**What the published panels show (S1-p64, S2-p42, S2-p43):** the same character but three different faces. S1-p64: full gray beard, hat, Rough Rider uniform. S2-p42: wild white hair, short white goatee, red church shirt, no hat (the hat is on another player). S2-p43: long narrow face, swept-back gray hair, short gray beard, star-chart backdrop. In all three the eyes render as **blank glowing white, no pupils or irises.** That glow is now visual canon.
+
+**Locked features (use in every prompt from Story 3 on):**
+- Long, narrow, deeply weathered face; deep vertical creases; high cheekbones
+- Swept-back silver-gray hair (not bald, not wild)
+- Short-to-medium gray-white beard, trimmed, not chest-length
+- **Both eyes blank, glowing milk-white, no pupils or irises** (the "residue of having looked at too much for too long")
+- Slight, knowing, amused half-smile; thin and rangy "like a fence post left out in weather"
+- Costume changes every era; the face never does
+
+**Approved references** (copied from the published panels): `references/approved/old_timer-01.webp` (S2-p43, best face), `-02` (S1-p64, costume and beard), `-03` (S2-p42, in-scene). Pass all three as `input_images` to `flux-2-pro`, name the era costume, and add the locked-feature phrase above. Standard Mignola style block on every prompt; never share a panel with the Fun Police.
 
 ## 10. OPEN DECISIONS FOR THE AUTHOR
 
